@@ -1,0 +1,57 @@
+# CrewAI Microservice Dependencies - Python 3.9 Compatible
+
+# Core CrewAI framework (compatible with Python 3.9)
+crewai==0.1.32
+crewai-tools==0.0.5
+
+# AI/ML Libraries (Python 3.9 compatible versions)
+openai>=1.30.0,<1.35.0
+anthropic>=0.25.0,<0.34.0
+langchain>=0.1.0,<0.2.0
+langchain-openai>=0.0.5,<0.1.0
+
+# Neo4j Integration
+neo4j>=5.0.0,<5.23.0
+py2neo>=2021.2.4
+
+# Data Processing
+pandas>=2.0.0,<2.2.0
+numpy>=1.24.0,<1.26.0
+pydantic>=2.0.0,<2.8.0
+pydantic-settings>=2.0.0,<2.4.0
+
+# Web Framework
+fastapi>=0.100.0,<0.112.0
+uvicorn>=0.20.0,<0.30.0
+python-multipart>=0.0.6
+
+# Task Queue
+celery>=5.2.0,<5.4.0
+redis>=4.0.0,<5.1.0
+
+# Monitoring & Logging
+structlog>=23.0.0,<24.3.0
+prometheus-client>=0.16.0,<0.21.0
+
+# Vector Operations (basic versions for Python 3.9)
+sentence-transformers>=2.2.0,<3.0.0
+chromadb>=0.4.0,<0.5.0
+faiss-cpu>=1.7.0,<1.8.0
+
+# Testing
+pytest>=7.0.0,<8.4.0
+pytest-asyncio>=0.21.0,<0.24.0
+pytest-cov>=4.0.0,<5.1.0
+httpx>=0.24.0,<0.28.0
+
+# Development
+black>=23.0.0,<24.9.0
+isort>=5.12.0,<5.14.0
+flake8>=6.0.0,<7.2.0
+mypy>=1.5.0,<1.12.0
+
+# Utilities
+python-dotenv>=1.0.0,<1.1.0
+tenacity>=8.0.0,<9.1.0
+aiofiles>=23.0.0,<24.2.0
+croniter>=1.4.0,<2.1.0

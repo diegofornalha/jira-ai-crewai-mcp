@@ -1,0 +1,63 @@
+# CrewAI Microservice Dependencies
+
+# Core CrewAI framework
+crewai>=0.36.0
+crewai-tools>=0.8.0
+
+# AI/ML Libraries
+claude-code-sdk>=0.0.22
+langchain>=0.2.16
+langchain-community>=0.2.17
+
+# Neo4j Integration
+neo4j>=5.23.0
+py2neo>=2021.2.4
+
+# Data Processing
+pandas>=2.2.2
+numpy>=1.26.4
+pydantic>=2.8.2
+pydantic-settings>=2.4.0
+
+# Web Framework
+fastapi>=0.112.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+
+# Task Queue
+celery>=5.3.4
+redis>=5.0.8
+
+# Monitoring & Logging
+structlog>=24.2.0
+prometheus-client>=0.20.0
+opentelemetry-api>=1.25.0
+opentelemetry-sdk>=1.25.0
+
+# Vector Operations
+sentence-transformers>=3.0.1
+chromadb>=0.5.5
+faiss-cpu>=1.8.0
+
+# Testing
+pytest>=8.3.2
+pytest-asyncio>=0.23.8
+pytest-cov>=5.0.0
+httpx>=0.27.0
+
+# Development
+black>=24.8.0
+isort>=5.13.2
+flake8>=7.1.0
+mypy>=1.11.0
+
+# Utilities
+python-dotenv>=1.0.1
+tenacity>=9.0.0
+aiofiles>=24.1.0
+croniter>=2.0.7
+
+# Optional: Advanced ML
+# scikit-learn>=1.5.1
+# torch>=2.4.0
+# transformers>=4.44.0

@@ -1,0 +1,439 @@
+# ===================================
+# JIRA AI CrewAI Enhanced .gitignore
+# Python/TypeScript/Node.js Project
+# ===================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Compiled binary addons
+build/Release
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# ===================================
+# Environment & Configuration
+# ===================================
+
+# dotenv environment variables file
+.env
+.env.test
+.env.production
+.env.local
+.env*.local
+
+# Next.js build output
+.next
+out
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Serverless directories
+.serverless/
+
+# Temporary folders
+tmp/
+temp/
+
+# ===================================
+# Python Specific
+# ===================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+venv*/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ===================================
+# TypeScript Specific
+# ===================================
+
+# Compiled output
+dist/
+build/
+lib/
+*.js.map
+*.d.ts.map
+
+# ===================================
+# IDE and Editor files
+# ===================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Local History for Visual Studio Code
+.history/
+
+# JetBrains IDEs
+.idea/
+*.swp
+*.swo
+
+# ===================================
+# Operating System Files
+# ===================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ===================================
+# Project Specific - JIRA AI CrewAI
+# ===================================
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+logs/
+*.log
+
+# Test output
+test-results/
+test-reports/
+
+# Archive files (development)
+archive/
+legacy/
+backup/
+
+# Memory files (Serena MCP)
+.serena/
+
+# Claude Code files
+.claude/
+*.claude-chat
+
+# MCP server temporary files
+mcp-*.json
+mcp-temp/
+.mcp.json
+
+# N8N workflow backups (legacy)
+n8n-backup/
+*.n8n.bak
+
+# Neo4j data (if running locally)
+neo4j-data/
+graph.db/
+
+# Documentation build output
+docs-build/
+
+# JIRA AI specific files
+jira-cache/
+crewai-cache/
+*.jira-backup
+*.crewai-backup
+
+# Project schedule and planning files (keep for documentation)
+# project_schedule.json - keeping for project documentation
+sprint_*.json
+planning_*.json
+
+# Temporary MCP integration files
+mcp-integration-*.json
+mcp-server-*.log
+
+# CrewAI service specific
+crewai-service/venv/
+crewai-service/.pytest_cache/
+crewai-service/__pycache__/
+crewai-service/*.egg-info/
+
+# Jayrah UI temporary files
+jayrah-ui-temp/
+jayrah-cache/
+
+# Additional Python cache and temporary files
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+
+# Additional IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+.editorconfig
+*.sublime-project
+*.sublime-workspace
+
+# Additional system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Additional temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.lock
+*.pid
+*.sock
+
+# Additional build and distribution files
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Additional log files
+log/
+
+# Additional database files
+*.mdb
+*.accdb
+
+# Additional configuration files that might contain secrets
+config.local.*
+settings.local.*
+secrets.*
+credentials.*
+
+# Development and testing files (additional)
+test-results/
+test-reports/
+coverage.xml
+*.cover
+
+# Additional Node.js files (if any)
+# Note: Most Node.js rules are already covered above
+
+# ===================================
+# Security & Sensitive Data
+# ===================================
+
+# API keys and tokens
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials.json
+secrets.json
+
+# Environment specific configs
+config.local.js
+config.local.json
+
+# JWT secrets
+jwt-secret.txt
+
+# SSL certificates (local development)
+ssl/
+certificates/
+
+# ===================================
+# Deployment & CI/CD
+# ===================================
+
+# Vercel
+.vercel
+
+# Deployment configurations (sensitive)
+deploy-config.json
+deployment.env
+
+# Docker development
+docker-compose.override.yml
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl.mcp.json

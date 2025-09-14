@@ -1,0 +1,20 @@
+[project]
+name = "mcp-jira"
+version = "0.1.0"
+description = "MCP server for JIRA with CrewAI integration"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "mcp[cli]>=1.13.1",
+    "jira>=3.8.0",
+    "python-dotenv>=1.0.0",
+    "structlog>=24.0.0",
+    "atlassian-python-api>=3.41.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-cov>=4.0.0"
+]

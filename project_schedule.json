@@ -1,0 +1,117 @@
+{
+  "project": "SCRUM - Sistema JIRA AI CrewAI MCP",
+  "start_date": "2025-09-13",
+  "sprints": [
+    {
+      "name": "Sprint 1 - Funda\u00e7\u00e3o",
+      "start": "2025-09-13",
+      "end": "2025-09-26",
+      "goals": [
+        "Configurar ambiente completo de desenvolvimento",
+        "Estabelecer padr\u00f5es e arquitetura",
+        "Configurar CI/CD pipeline"
+      ],
+      "issues": [
+        {
+          "key": "SCRUM-1",
+          "summary": "Configurar ambiente de desenvolvimento",
+          "type": "Tarefa",
+          "status": "Tarefas pendentes",
+          "story_points": 5,
+          "priority": 1
+        }
+      ],
+      "story_points": 5
+    },
+    {
+      "name": "Sprint 2 - Core Features",
+      "start": "2025-09-27",
+      "end": "2025-10-10",
+      "goals": [
+        "Implementar autentica\u00e7\u00e3o completa",
+        "Criar estrutura base da aplica\u00e7\u00e3o",
+        "Integrar com JIRA API"
+      ],
+      "issues": [
+        {
+          "key": "SCRUM-2",
+          "summary": "Implementar autentica\u00e7\u00e3o de usu\u00e1rios",
+          "type": "Hist\u00f3ria",
+          "status": "Tarefas pendentes",
+          "story_points": 8,
+          "priority": 1
+        }
+      ],
+      "story_points": 8
+    },
+    {
+      "name": "Sprint 3 - Quality & Testing",
+      "start": "2025-10-11",
+      "end": "2025-10-24",
+      "goals": [
+        "Resolver bugs cr\u00edticos",
+        "Implementar testes unit\u00e1rios e integra\u00e7\u00e3o",
+        "Garantir cobertura de 80%+"
+      ],
+      "issues": [
+        {
+          "key": "SCRUM-3",
+          "summary": "Bug no formul\u00e1rio de cadastro",
+          "type": "Bug",
+          "status": "Tarefas pendentes",
+          "story_points": 3,
+          "priority": 1
+        },
+        {
+          "key": "SCRUM-4",
+          "summary": "Criar testes unit\u00e1rios",
+          "type": "Tarefa",
+          "status": "Tarefas pendentes",
+          "story_points": 5,
+          "priority": 2
+        }
+      ],
+      "story_points": 8
+    },
+    {
+      "name": "Sprint 4 - Documentation & Polish",
+      "start": "2025-10-25",
+      "end": "2025-11-07",
+      "goals": [
+        "Documentar API completa",
+        "Criar guias de usu\u00e1rio",
+        "Preparar para produ\u00e7\u00e3o"
+      ],
+      "issues": [
+        {
+          "key": "SCRUM-5",
+          "summary": "Documentar API REST",
+          "type": "Tarefa",
+          "status": "Tarefas pendentes",
+          "story_points": 3,
+          "priority": 3
+        }
+      ],
+      "story_points": 3
+    }
+  ],
+  "milestones": [
+    {
+      "name": "MVP Ready",
+      "date": "2025-10-11",
+      "description": "Minimum Viable Product com autentica\u00e7\u00e3o funcionando"
+    },
+    {
+      "name": "Beta Release",
+      "date": "2025-10-25",
+      "description": "Vers\u00e3o beta com todos os bugs cr\u00edticos resolvidos"
+    },
+    {
+      "name": "Production Release",
+      "date": "2025-11-08",
+      "description": "Lan\u00e7amento em produ\u00e7\u00e3o com documenta\u00e7\u00e3o completa"
+    }
+  ],
+  "team_velocity": 20,
+  "sprint_duration": 14
+}
