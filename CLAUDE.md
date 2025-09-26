@@ -1,28 +1,28 @@
 # CLAUDE.md
 
-Guidance for Claude Code when working with the Jira AI Bot repository.
+Guidance for Claude Code quando working com the Jira AI Bot repositório.
 
-## 🎯 Project Overview
+## 🎯 projeto Visão Geral
 
-**Jira AI Bot** - Neo4j-first intelligent delivery intelligence system with AI-powered insights and GraphRAG semantic search.
+**Jira AI Bot** - Neo4j-primeiro intelligent entrega intelligence system com AI-powered insights e GraphRAG semantic buscar.
 
-### Current Status (September 2025)
-- **Production**: https://jira-ai-hlcakgjvu-notromrais-projects.vercel.app/
-- **Architecture**: Neo4j-first with GraphRAG (migrated from Jira-first)
-- **Database**: 7,277 nodes, 1,409 MintEntity issues, 11 active projects
-- **Languages**: Hebrew and English content support
-- **Quality**: Zero TypeScript errors, comprehensive test coverage
+### atual Status (September 2025)
+- **produção**: https://jira-ai-hlcakgjvu-notromrais-projects.vercel.app/
+- **Arquitetura**: Neo4j-primeiro com GraphRAG (migrated de Jira-primeiro)
+- **banco de dados**: 7,277 nodes, 1,409 MintEntity issues, 11 ativo projects
+- **Languages**: Hebrew e English content support
+- **Quality**: Zero TypeScript erros, comprehensive teste coverage
 
-### Core Stack
+### Core pilha
 - **Backend**: TypeScript, Node.js, Express.js
-- **Database**: Neo4j AuraDB with vector embeddings (text-embedding-3-large, 3072 dimensions)
+- **banco de dados**: Neo4j AuraDB com vector embeddings (texto-embedding-3-large, 3072 dimensions)
 - **AI**: OpenRouter (Claude 3.5 Sonnet), Mastra Agent System
-- **Deployment**: Vercel Serverless Functions
-- **Real-time**: Socket.IO WebSockets
+- **Implantação**: Vercel Serverless funções
+- **Real-tempo**: Socket.IO WebSockets
 
-## 🏗️ Architecture
+## 🏗️ Arquitetura
 
-### Neo4j-First Data Flow
+### Neo4j-primeiro Data Flow
 ```
 User Query → Mastra-Lite Router (85% confidence)
     ↓
@@ -35,7 +35,7 @@ AI Synthesis (Claude 3.5 Sonnet)
 Knowledge-Enhanced Response
 ```
 
-### Project Structure
+### projeto Structure
 ```
 src/
 ├── agents/           # Mastra Agent System (6 specialized agents)
@@ -60,15 +60,15 @@ tests/
 └── scripts/          # Test utilities
 ```
 
-## 🚀 Getting Started
+## 🚀 Começando
 
-### Prerequisites
+### Pré-requisitos
 - Node.js ≥ 18.0.0
 - Neo4j AuraDB instance
 - Jira API access
 - OpenRouter API key
 
-### Quick Setup
+### Quick Configuração
 ```bash
 # Install and configure
 npm install
@@ -81,7 +81,7 @@ npm run chat
 # Access at http://localhost:3000
 ```
 
-### Required Environment Variables
+### obrigatório Environment variáveis
 ```bash
 # Critical for full functionality
 JIRA_DOMAIN=your-domain.atlassian.net
@@ -100,7 +100,7 @@ CLOCKWORK_API_KEY=time-tracking
 # Note: LibSQL no longer used - memory provided by Neo4j MCP Memory
 ```
 
-## 💻 Development Commands
+## 💻 desenvolvimento comandos
 
 ### Core Operations
 ```bash
@@ -126,35 +126,35 @@ npm run neo4j:health         # Health check
 npm run neo4j:stats          # Database statistics
 ```
 
-## 🔌 API Reference
+## 🔌 Referência da API
 
-### Primary Endpoints
+### primário Endpoints
 
 #### POST /api/query
-Main endpoint with intelligent routing and full Jira/Neo4j integration.
-- **Input**: `{ query: string, sessionId?: string }`
-- **Features**: Mastra-Lite routing, semantic search, multi-project support
-- **Response**: AI-enhanced insights with source attribution
+principal endpoint com intelligent routing e full Jira/Neo4j integração.
+- **entrada**: `{ query: string, sessionId?: string }`
+- **Recursos**: Mastra-Lite routing, semantic buscar, multi-projeto support
+- **resposta**: AI-enhanced insights com source attribution
 
 #### POST /api/mastra-agent
-Direct access to specialized agents.
-- **Agents**: delivery-intelligence, risk-assessment, team-analysis, project-health, semantic-search
-- **Input**: `{ message: string, agent?: string, options?: object }`
+Direct access para specialized agents.
+- **Agents**: entrega-intelligence, risk-assessment, equipe-analysis, projeto-health, semantic-buscar
+- **entrada**: `{ message: string, agent?: string, options?: object }`
 
 #### GET /api/health
-System health and connectivity status.
+System health e connectivity status.
 
-#### GET /api/monitoring
-Comprehensive performance dashboard with Vercel-specific insights.
+#### GET /api/monitoramento
+Comprehensive desempenho painel com Vercel-specific insights.
 
 ## 🤖 Mastra Agent System
 
 ### Available Agents
-1. **Delivery Intelligence** - Velocity metrics and delivery insights
-2. **Risk Assessment** - Risk analysis and mitigation strategies
-3. **Team Analysis** - Capacity planning and workload optimization
-4. **Project Health** - Overall health indicators and recommendations
-5. **Semantic Search** - Knowledge graph exploration
+1. **entrega Intelligence** - Velocity métricas e entrega insights
+2. **Risk Assessment** - Risk analysis e mitigation strategies
+3. **equipe Analysis** - Capacity planning e workload otimização
+4. **projeto Health** - Overall health indicators e recommendations
+5. **Semantic buscar** - Knowledge gráfico exploration
 6. **General Purpose** - Fallback for unclassified queries
 
 ### Sample Queries
@@ -166,47 +166,47 @@ Comprehensive performance dashboard with Vercel-specific insights.
 "What patterns exist in our blockers?"
 ```
 
-## 🧠 Neo4j GraphRAG Features
+## 🧠 Neo4j GraphRAG Recursos
 
-### Vector Search Configuration
+### Vector buscar Configuração
 - **Index**: mint_entity_embeddings_simple
-- **Model**: text-embedding-3-large (3072 dimensions)
-- **Similarity**: Cosine similarity with hybrid scoring
-- **Threshold**: 0.7 minimum similarity score
+- **Model**: texto-embedding-3-large (3072 dimensions)
+- **Similarity**: Cosine similarity com hybrid scoring
+- **Threshold**: 0.7 mínimo similarity score
 
-### Knowledge Graph Structure
+### Knowledge gráfico Structure
 - **MintEntity nodes**: Issues, Projects, Epics, Stories, Bugs
-- **Relationships**: Project linkages, epic hierarchies, dependencies
-- **Embeddings**: Automated generation for semantic search
+- **Relationships**: projeto linkages, epic hierarchies, dependencies
+- **Embeddings**: Automated generation for semantic buscar
 
-## 📊 Production Projects
+## 📊 produção Projects
 
-Active projects with varying issue counts:
+ativo projects com varying problema counts:
 - **BBW** - Backend workflows
 - **SHTRM** - Stream processing
-- **AHW** - Authentication hub
+- **AHW** - autenticação hub
 - **DKA** - Delek Motors backend
-- **JOBS** - Job processing system
-- **AL** - Analytics layer
-- **ANA** - Analytics platform
-- **MAI** - AI integration
+- **JOBS** - trabalho processing system
+- **AL** - análise layer
+- **ANA** - análise platform
+- **MAI** - AI integração
 - **SENSE8** - Mobile application
-- **BUA** - Business analytics
-- **RUS** - Russian localization (1,193 active issues)
+- **BUA** - Business análise
+- **RUS** - Russian localização (1,193 ativo issues)
 
-## 🔧 MCP Integration
+## 🔧 MCP integração
 
 ### Configured Servers
 
-#### Serena MCP (Active)
-IDE assistant with project memory and intelligent code navigation.
-- **Memories**: 32 active project context memories
-- **Features**: Symbol search, documentation, persistent context
+#### Serena MCP (ativo)
+IDE assistant com projeto memória e intelligent code navigation.
+- **Memories**: 32 ativo projeto context memories
+- **Recursos**: Symbol buscar, Documentação, persistent context
 
-#### Neo4j MCP Memory (Active)
-Conversation memory with graph storage.
+#### Neo4j MCP memória (ativo)
+Conversation memória com gráfico armazenamento.
 - **Context Retention**: >90% across sessions
-- **Features**: Entity relationships, semantic search
+- **Recursos**: Entity relationships, semantic buscar
 
 ## 🚨 Troubleshooting
 
@@ -219,40 +219,40 @@ npm run neo4j:health       # Test Neo4j
 npm run timetracking:test  # Test time tracking
 ```
 
-#### Performance Issues
-- Check `/api/monitoring` for metrics
-- Review Vercel function logs
-- Monitor cold start frequency
-- Verify database query performance
+#### desempenho Issues
+- verificar `/api/monitoring` for métricas
+- Review Vercel função logs
+- Monitor cold iniciar frequency
+- verificar banco de dados query desempenho
 
 #### MCP Issues
 - Ensure servers configured in Claude Code
-- Check `.mcp.json` for correct paths
-- Verify environment variables accessible
+- verificar `.mcp.json` for correct paths
+- verificar environment variáveis accessible
 
 ### Quick Fixes
-1. **504 Timeouts**: Check Vercel function timeout settings
-2. **Empty Results**: Verify project exists in Neo4j (use real projects like DKA, RUS)
-3. **Authentication Errors**: Validate API tokens in environment variables
-4. **Vector Search Failures**: Ensure embeddings index is created and populated
+1. **504 Timeouts**: verificar Vercel função timeout configurações
+2. **Empty Results**: verificar projeto exists in Neo4j (use real projects like DKA, RUS)
+3. **autenticação erros**: validar API tokens in environment variáveis
+4. **Vector buscar Failures**: Ensure embeddings index is created e populated
 
-## 📈 Performance Metrics
+## 📈 desempenho métricas
 
-- **Response Times**: 350ms-11s (complexity-dependent)
-- **Success Rate**: 100% for valid requests
+- **resposta Times**: 350ms-11s (complexity-dependent)
+- **sucesso Rate**: 100% for valid requests
 - **Intent Recognition**: 95% accuracy
-- **Context Retention**: >90% conversation memory
-- **Vector Search**: 0.7+ similarity threshold
-- **Database Size**: 7,277 nodes, 1,409 MintEntities
+- **Context Retention**: >90% conversation memória
+- **Vector buscar**: 0.7+ similarity threshold
+- **banco de dados tamanho**: 7,277 nodes, 1,409 MintEntities
 
-## ✅ Recent Achievements (Sept 2025)
+## ✅ recente Achievements (Sept 2025)
 
-1. **Neo4j-First Migration**: Completed transition from Jira-first to Neo4j-first architecture
-2. **Vector Index Creation**: mint_entity_embeddings_simple with optimal performance
-3. **Memory Architecture Update**: Migrated from LibSQL to Neo4j MCP Memory for serverless compatibility
-4. **Production Validation**: Confirmed all systems operational with real data
-5. **Code Cleanup**: 60% reduction in duplication, zero TypeScript errors
+1. **Neo4j-primeiro migração**: Completed transition de Jira-primeiro para Neo4j-primeiro Arquitetura
+2. **Vector Index Creation**: mint_entity_embeddings_simple com optimal desempenho
+3. **memória Arquitetura atualizar**: Migrated de LibSQL para Neo4j MCP memória for serverless compatibilidade
+4. **produção validação**: Confirmed todos systems operational com real data
+5. **Code Cleanup**: 60% reduction in duplication, zero TypeScript erros
 
 ---
 
-**For detailed documentation, see the `docs/` directory.**
+**For detailed Documentação, Veja o `docs/` diretório.**
